@@ -4,7 +4,7 @@
 * [Endpoints de documentos](https://github.com/scieloorg/document-store/wiki/documents-endpoints)
 
 ## Issues:
-* Endpoints de /issues
+* [Endpoints de fascículo](https://github.com/scieloorg/document-store/wiki/issues-endpoints)
 
 ## Journals:
 * Endpoints de /journals
