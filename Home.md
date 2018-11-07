@@ -7,4 +7,4 @@
 * [Endpoints de fascículo](https://github.com/scieloorg/document-store/wiki/issues-endpoints)
 
 ## Journals:
-* Endpoints de /journals
+* [Endpoints de fascículo](https://github.com/scieloorg/document-store/wiki/journal-endpoints)
