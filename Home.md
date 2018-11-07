@@ -1,7 +1,7 @@
 # Welcome to the document-store wiki!
 
 ## Documentos
-* Endpoints de /documents
+* [Endpoints de documentos](https://github.com/scieloorg/document-store/wiki/documents-endpoints)
 
 ## Issues:
 * Endpoints de /issues
