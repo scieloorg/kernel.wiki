@@ -8,9 +8,20 @@ Lista todos os artigos na base
 - since: data para filtrar documentos com timestamp (maior ou igual que)
 - since: data para filtrar documentos com timestamp (menor ou igual que)
 
+### Metadados do conjunto retorando:
+```json
+"metadata": {
+    "total": 1234,
+    "filters": {
+        "since": null,
+        "until": null
+    }
+}
+```
+
 ### Saida:
 ```json
-[
+objects: [
     {
         "id": "S0034-89102014000200301",
         "timestamp": "2018-08-05T23:02:29.392990Z"
