@@ -4,37 +4,51 @@
 Lista todos os artigos na base
 
 ### Filtros via querystring:
-- collection: acrônimo de coleção
-- since: data para filtrar documentos com timestamp (maior ou igual que)
-- since: data para filtrar documentos com timestamp (menor ou igual que)
+- **collection**: acrônimo de coleção
+- **since**: data para filtrar documentos com timestamp (maior ou igual que)
+- **until**: data para filtrar documentos com timestamp (menor ou igual que)
 
 ### Metadados do conjunto retorando:
 ```json
-"metadata": {
-    "total": 1234,
-    "filters": {
-        "since": null,
-        "until": null
-    }
-}
+...
+	"meta": {
+		"total": 1234,
+		"filters": {
+			"since": null,
+			"until": null
+		}
+	}
+...
 ```
+
+- **total**: quantindade de objetos retornados
+- **filters**: lista de filtros e valores aplicados
 
 ### Saida:
 ```json
-objects: [
-    {
-        "id": "S0034-89102014000200301",
-        "timestamp": "2018-08-05T23:02:29.392990Z"
-    },
-    {
-        "id": "S0034-89102014000200302",
-        "timestamp": "2018-08-11T20:20:20.392990Z"
-    },
-    {
-        "id": "S1234-89102014000200302",
-        "timestamp": "2018-08-11T20:20:20.392990Z"
-    }
-]
+{
+	"meta": {
+		"total": 3,
+		"filters": {
+			"since": null,
+			"until": null
+		}
+	},
+	"objects": [
+                {
+			"id": "S0034-89102014000200301",
+			"timestamp": "2018-08-05T23:02:29.392990Z"
+		},
+		{
+			"id": "S0034-89102014000200302",
+			"timestamp": "2018-08-11T20:20:20.392990Z"
+		},
+		{
+			"id": "S1234-89102014000200302",
+			"timestamp": "2018-08-11T20:20:20.392990Z"
+		}
+	]
+}
 ```
 
 ## /documents/:doc-id
