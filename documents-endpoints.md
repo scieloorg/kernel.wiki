@@ -3,8 +3,8 @@
 ## /documents
 foo
 
-## /documents/<doc-id>
+## /documents/:doc-id
 bar
 
-## /documents/<doc-id>/front
+## /documents/:doc-id/front
 baz
