@@ -1,9 +1,9 @@
 # Endpoints
 
-## /journal
+## /search
 
 ### GET
-Lista todos os periódicos na base
+*TODO*
 
 #### Filtros via querystring:
 *TODO*
@@ -22,7 +22,7 @@ Lista todos os periódicos na base
             "per_page": 1000,
             "total_pages": 2,
             "prev": null,
-            "next": "/journal?page=2"
+            "next": "/search?page=2"
         }
     }
 ...
