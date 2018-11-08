@@ -1,14 +1,16 @@
 # Endpoints
 
 ## /documents
+
+### GET
 Lista todos os artigos na base
 
-### Filtros via querystring:
+#### Filtros via querystring:
 - **collection**: acrônimo de coleção
 - **since**: data para filtrar documentos com timestamp (maior ou igual que)
 - **until**: data para filtrar documentos com timestamp (menor ou igual que)
 
-### Metadados do conjunto retorando:
+#### Metadados do conjunto retornando:
 ```json
 ...
 	"meta": {
@@ -21,10 +23,10 @@ Lista todos os artigos na base
 ...
 ```
 
-- **total**: quantindade de objetos retornados
+- **total**: quantidade de objetos retornados
 - **filters**: lista de filtros e valores aplicados
 
-### Saida:
+#### Saída:
 ```json
 {
 	"meta": {
@@ -52,6 +54,9 @@ Lista todos os artigos na base
 ```
 
 ## /documents/:doc-id
+
+### GET
+
 ```json
 {
     "_id" : "948ba5f6820a4952bb21d4f9cb36e812",
