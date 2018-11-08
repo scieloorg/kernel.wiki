@@ -11,3 +11,6 @@
 
 ## Journals:
 * [Endpoints de Periódicos](https://github.com/scieloorg/document-store/wiki/journal-endpoints)
+
+## Search:
+* [Endpoints de Busca](https://github.com/scieloorg/document-store/wiki/search-endpoints)
