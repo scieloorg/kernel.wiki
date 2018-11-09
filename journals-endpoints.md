@@ -1,11 +1,11 @@
 <!--ToC-->
 * [Endpoints](#endpoints)
-  * [/journal](#journal)
+  * [/journals](#journal)
     * [GET](#get)
       * [Filtros via querystring:](#filtros-via-querystring)
       * [Metadados do conjunto retornando:](#metadados-do-conjunto-retornando)
       * [Saída:](#sa%C3%ADda)
-  * [/journal/:journal-id](#journaljournal-id)
+  * [/journals/:journal-id](#journaljournal-id)
     * [GET](#get-1)
       * [Filtros via querystring:](#filtros-via-querystring-1)
       * [Saída:](#sa%C3%ADda-1)
@@ -14,7 +14,7 @@
 <!--/ToC-->
 # Endpoints
 
-## /journal
+## /journals
 
 ### GET
 Lista todos os periódicos na base
@@ -36,7 +36,7 @@ Lista todos os periódicos na base
             "per_page": 1000,
             "total_pages": 2,
             "prev": null,
-            "next": "/journal?page=2"
+            "next": "/journals?page=2"
         }
     }
 ...
@@ -65,7 +65,7 @@ Lista todos os periódicos na base
             "per_page": 1000,
             "total_pages": 2,
             "prev": null,
-            "next": "/journal?page=2"
+            "next": "/journals?page=2"
         }
     },
     "objects": [
@@ -86,7 +86,7 @@ Lista todos os periódicos na base
 ```
 
 
-## /journal/:journal-id
+## /journals/:journal-id
 
 ### GET
 Retorna um journal com id igual ao valor de `:journal-id`:
