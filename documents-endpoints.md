@@ -217,8 +217,39 @@ Retorna os dados do *front* definidos no documento com id igual ao valor de `:do
 *TODO*
 
 #### Saída:
-*TODO*
+```json
+{
+    "id": "123456",
+    "pid": "S189128918298",
+    "journal": "/journals/:journal_id",
+    "archive": "/archives/:journal_id/:year/:issue_id",
+    "title": "Título do Artigo",
 
+    *TODO: Analisar esses campos*
+    "title": "",
+    "translated_titles": "",
+    "section": "",
+    "sections": "",
+    "authors": "",
+    "abstracts": "",
+    "is_aop": "",
+    "order": "",
+    "doi": "",
+    "pid": "",
+    "aop_pid": "",
+    "languages": "",
+    "original_language": "",
+
+    publication_date = StringField()
+    type = StringField()
+    keywords = EmbeddedDocumentListField(ArticleKeyword)
+
+    elocation = StringField()
+    fpage = StringField()
+    fpage_sequence = StringField()
+    lpage = StringField()
+}
+```
 
 ## /documents/:doc-id/html
 
