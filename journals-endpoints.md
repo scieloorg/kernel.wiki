@@ -96,3 +96,112 @@ Retorna um journal com id igual ao valor de `:journal-id`:
 
 #### Saída:
 *TODO*
+```json
+
+{
+
+formal
+    'title': '',
+    'mission': {
+                'es': 'Publicar y diseminar productos del trabajo cient\u00edfico relevantes para la Salud P\u00fablica',
+                'pt': 'Publicar e disseminar produtos do trabalho cient\u00edfico que sejam relevantes para a Sa\u00fade P\u00fablica',
+                'en': 'To publish and divulge scientific production on subjects of relevance to Public Health',
+            },
+    'title_iso': '',
+    'short_title': '',
+    'previous_journal_ref': '',
+    'next_journal_ref': '',
+    'other_titles': [
+        'Journal of Public Health',
+        'Rev. Sa\u00fade P\u00fablica',
+        'Rev. sa\u00fade p\u00fablica',
+        ],
+    'ISSN': 
+        {
+           'PRINT': '0034-8910',
+           'ONLINE': '1518-8787'
+        }
+    ,
+
+complementares (e podem variar no decorrer do tempo)
+    'publishers': [
+        {
+            'name': 'Faculdade de Sa\u00fade P\u00fablica da Universidade de S\u00e3o Paulo',
+            'country': 'Brasil',
+            'state': 'SP',
+            'city': 'São Paulo',
+            'address': 'Avenida Dr. Arnaldo, 715\n01246-904 S\u00e3o Paulo SP Brazil',
+            'phone_number': '+55 11 3061-7985',
+            'email': 'revsp@usp.br',
+            'enable_contact': 'true',
+        },
+    ],
+    'sponsors': [ 
+        {
+            'name': 'Faculdade de Sa\u00fade P\u00fablica da Universidade de S\u00e3o Paulo',
+            'logo': 'http://www.fsp.usp.br/site/wp-content/themes/faculdade/inc/imgs/logo-topo.png',
+        },
+        {
+            'name': 'Faculdade de Sa\u00fade P\u00fablica da Universidade de S\u00e3o Paulo',
+            'logo': 'http://www.fsp.usp.br/site/wp-content/themes/faculdade/inc/imgs/logo-topo.png',
+        },
+    ],
+    'copyright': [
+        {
+            'holder': 'Faculdade de Sa\u00fade P\u00fablica da Universidade de S\u00e3o Paulo',
+            'initial_date': '2017',
+        },
+        {
+            'holder': 'Faculdade de Sa\u00fade P\u00fablica da Universidade de S\u00e3o Paulo',
+            'initial_date': '2015',
+            'final_date': '2016',
+        },
+    ],
+
+
+controle
+
+    '_id': 'ID',
+    'jid':'JID',
+    'title_slug': 'rsp',
+    'acronym': 'rsp',
+    'scielo_issn': '0034-8910',
+    'created': '2018-08-05T23:05:14.882129Z',
+    'updated': '2018-08-05T23:05:14.882129Z',
+
+    'current_status': '',
+    'issue_count': '',
+    'last_issue': '',
+
+
+collection
+    'collection': ['scl', 'spa'],
+    'timeline': {'scl': [
+                        {'entrada': '2018-08-05T23:05:14.882129Z'}, 
+                    ]
+                },
+    'is_public': '',
+    'unpublish_reason': '',
+
+
+indexacao
+    'subject_descriptors': [],
+    'subject_categories': [],
+    'study_areas': [],
+    
+
+bases
+    'scimago_id': '',
+    'index_at': '',
+
+
+site
+    'social_networks': [],
+    'online_submission_url': '',
+    'logo_url': '',
+
+    'metrics': '',
+
+}
+
+```
