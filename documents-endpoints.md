@@ -111,10 +111,14 @@ Lista todos os artigos na base
 ### GET
 Retorna um documento com id igual ao valor de `:doc-id`:
 
-#### Filtros via querystring:
-*TODO*
-
 #### Saída:
+
+- **id**: Identificação do Documento
+- **versions**: Lista de objetos que representam versões de documentos com:
+  - **assets**: Conjunto com chave e valor das referencias dos ativos digitais.
+    A chave é a identificação do ativo digital e o valor é uma lista contendo o timestamp (com timezone) e url do ativo digital
+  - **data**: url do artigo na versão xml
+  - **timestamp**: timestamp (com timezone) de criação da versão
 
 ```json
 {
