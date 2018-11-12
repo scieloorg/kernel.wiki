@@ -97,111 +97,115 @@ Retorna um journal com id igual ao valor de `:journal-id`:
 #### Saída:
 *TODO*
 ```json
-
 {
-
-formal
-    'title': '',
-    'mission': {
-                'es': 'Publicar y diseminar productos del trabajo cient\u00edfico relevantes para la Salud P\u00fablica',
-                'pt': 'Publicar e disseminar produtos do trabalho cient\u00edfico que sejam relevantes para a Sa\u00fade P\u00fablica',
-                'en': 'To publish and divulge scientific production on subjects of relevance to Public Health',
-            },
-    'title_iso': '',
-    'short_title': '',
-    'previous_journal_ref': '',
-    'next_journal_ref': '',
-    'other_titles': [
-        'Journal of Public Health',
-        'Rev. Sa\u00fade P\u00fablica',
-        'Rev. sa\u00fade p\u00fablica',
-        ],
-    'ISSN': 
+    "title": "Revista de Saúde Pública",
+    "ISSN": 
         {
-           'PRINT': '0034-8910',
-           'ONLINE': '1518-8787'
-        }
-    ,
+           "PRINT": "0034-8910",
+           "ONLINE": "1518-8787"
+        },
+    "title_iso": "Rev. Saúde Pública",
+    "short_title": "Rev. saúde pública",
+    "mission": {
+        "es": "Publicar y diseminar productos del trabajo científico relevantes para la Salud Pública",
+        "pt": "Publicar e disseminar produtos do trabalho científico que sejam relevantes para a Saúde Pública",
+        "en": "To publish and divulge scientific production on subjects of relevance to Public Health",
+    },
+    "subject_descriptors": ["SAUDE COLETIVA", "SAUDE PUBLICA", "MICROBIOLOGIA"],
+    "subject_categories": ["PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH", "SOCIOLOGY"],
+    "study_areas": ["Health Science"],
 
-complementares (e podem variar no decorrer do tempo)
-    'publishers': [
+    "publishers": [
         {
-            'name': 'Faculdade de Sa\u00fade P\u00fablica da Universidade de S\u00e3o Paulo',
-            'country': 'Brasil',
-            'state': 'SP',
-            'city': 'São Paulo',
-            'address': 'Avenida Dr. Arnaldo, 715\n01246-904 S\u00e3o Paulo SP Brazil',
-            'phone_number': '+55 11 3061-7985',
-            'email': 'revsp@usp.br',
-            'enable_contact': 'true',
+            "name": "Faculdade de Saúde Pública da Universidade de São Paulo",
+            "country": "Brasil",
+            "state": "SP",
+            "city": "São Paulo",
+            "address": "Avenida Dr. Arnaldo, 715\n01246-904 São Paulo SP Brazil",
+            "phone_number": "+55 11 3061-7985",
+            "email": "revsp@usp.br",
+            "enable_contact": "true",
         },
     ],
-    'sponsors': [ 
+    "sponsors": [ 
         {
-            'name': 'Faculdade de Sa\u00fade P\u00fablica da Universidade de S\u00e3o Paulo',
-            'logo': 'http://www.fsp.usp.br/site/wp-content/themes/faculdade/inc/imgs/logo-topo.png',
+            "name": "Faculdade de Saúde Pública da Universidade de São Paulo",
+            "logo": "http://www.fsp.usp.br/site/wp-content/themes/faculdade/inc/imgs/logo-topo.png",
         },
         {
-            'name': 'Faculdade de Sa\u00fade P\u00fablica da Universidade de S\u00e3o Paulo',
-            'logo': 'http://www.fsp.usp.br/site/wp-content/themes/faculdade/inc/imgs/logo-topo.png',
+            "name": "Faculdade de Saúde Pública da Universidade de São Paulo",
+            "logo": "http://www.fsp.usp.br/site/wp-content/themes/faculdade/inc/imgs/logo-topo.png",
         },
     ],
-    'copyright': [
+    "copyright": [
         {
-            'holder': 'Faculdade de Sa\u00fade P\u00fablica da Universidade de S\u00e3o Paulo',
-            'initial_date': '2017',
+            "holder": "Faculdade de Saúde Pública da Universidade de São Paulo",
+            "initial_date": "2017",
         },
         {
-            'holder': 'Faculdade de Sa\u00fade P\u00fablica da Universidade de S\u00e3o Paulo',
-            'initial_date': '2015',
-            'final_date': '2016',
+            "holder": "Faculdade de Saúde Pública da Universidade de São Paulo",
+            "initial_date": "2015",
+            "final_date": "2016",
         },
     ],
 
-
-controle
-
-    '_id': 'ID',
-    'jid':'JID',
-    'title_slug': 'rsp',
-    'acronym': 'rsp',
-    'scielo_issn': '0034-8910',
-    'created': '2018-08-05T23:05:14.882129Z',
-    'updated': '2018-08-05T23:05:14.882129Z',
-
-    'current_status': '',
-    'issue_count': '',
-    'last_issue': '',
-
-
-collection
-    'collection': ['scl', 'spa'],
-    'timeline': {'scl': [
-                        {'entrada': '2018-08-05T23:05:14.882129Z'}, 
-                    ]
-                },
-    'is_public': '',
-    'unpublish_reason': '',
-
-
-indexacao
-    'subject_descriptors': [],
-    'subject_categories': [],
-    'study_areas': [],
-    
-
-bases
-    'scimago_id': '',
-    'index_at': '',
-
-
-site
-    'social_networks': [],
-    'online_submission_url': '',
-    'logo_url': '',
-
-    'metrics': '',
+    "previous_journal_ref": "",
+    "next_journal_ref": "",
+    "parallel_titles": [
+        "Journal of Public Health",
+    ],
+    "other_titles": [
+        "Journal of Public Health",
+        "Rev. Saúde Pública",
+        "Rev. saúde pública",
+     ],
+    "frequency" : "A",
+    "model": "continuous",
+    "foundation_date": "1967",
+    "initial_issue_number": "1",
+    "initial_issue_volume": "1",
+    "termination_date": "",
+    "final_issue_number": "",
+    "final_issue_volume": "",
+    "index_at": [
+        "CAB-Health",
+        "EMBASE",
+        "Popline",
+        "LILACS",
+        "AdSaúde",
+        "DOCPAL",
+        "Abstracts on Hygiene and Communicable Diseases",
+        "Abstracts on Zooparasitology",
+        "Biological Abstracts",
+        "Current Contents/Social & Behavioral Science",
+        "entomology Abstracts",
+        "Excerpta Medica",
+        "Index Medicus",
+        "Microbiology Abstracts",
+        "Nutrition Abstracts and Reviews-SeriesB",
+        "Review Medical Veterinary entomology",
+        "Safety Science Abstracts Journal",
+        "Social Science Citation Index",
+        "Tropical Diseases Bulletin",
+        "Veterinary Bulletin",
+        "Virology Abstracts",
+        "ISI",
+        "PubMed",
+        "SSCI"
+    ],
+    "social_networks": [],
+    "online_submission_url": "http://mc04.manuscriptcentral.com/rsp-scielo",
+    "logo_url": "",
+    "metrics": "",
+    "IDs": {
+        "scimago": "scimago_id",
+        "SeCS": "secs number",
+        "medline_code": "medline code",
+        "mediline_title": "Rev Saude Publica",
+        "national_code": "068227-6"
+    },
+    "text languages": ["es", "pt", "en"],
+    "abstract languages": ["es", "pt", "en"],
 
 }
-
 ```
