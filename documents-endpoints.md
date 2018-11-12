@@ -225,7 +225,8 @@ Retorna os dados do *front* definidos no documento com id igual ao valor de `:do
     "archive": "/archives/:journal_id/:year/:issue_id",
     "original_title": "Título do Artigo",
     "translated_titles": {
-        "lang": "Title",
+        "en": "Title",
+        "es": "Título",
     },
     "original_section": "Título da Seção no Sumário no Idioma Original",
     "translated_sections": {
