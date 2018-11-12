@@ -223,31 +223,47 @@ Retorna os dados do *front* definidos no documento com id igual ao valor de `:do
     "pid": "S189128918298",
     "journal": "/journals/:journal_id",
     "archive": "/archives/:journal_id/:year/:issue_id",
-    "title": "Título do Artigo",
-
-    *TODO: Analisar esses campos*
-    "title": "",
-    "translated_titles": "",
-    "section": "",
-    "sections": "",
-    "authors": "",
-    "abstracts": "",
-    "is_aop": "",
-    "order": "",
-    "doi": "",
-    "pid": "",
+    "original_title": "Título do Artigo",
+    "translated_titles": {
+        "lang": "Title",
+    },
+    "original_section": "Título da Seção no Sumário no Idioma Original",
+    "translated_sections": {
+        "en": "Título da Seção no Sumário no Idioma en",
+        "es": "Título da Seção no Sumário no Idioma es",
+    },
+    "authors": [
+        {"prefix": "Dr.", "last_name": "Sobrenome", "name": "Nome 1", "suffix": ""},
+        {"prefix": "PHD", "last_name": "Sobrenome", "name": "Nome 2"},
+        {"last_name": "Sobrenome", "name": "Nome 3", "suffix": "Jr"},
+    ],
+    "original_abstract": "Texto de abstract",
+    "translated_abstracts": {
+        "en": "Texto em en",
+        "es": "Texto em es",
+    },
+    "is_aop": false,
+    "order": 1,
+    "doi": "10.1590/S0034-8910.2014048004629",
+    "pid": "S0034-89102014048004629",
     "aop_pid": "",
-    "languages": "",
-    "original_language": "",
-
-    publication_date = StringField()
-    type = StringField()
-    keywords = EmbeddedDocumentListField(ArticleKeyword)
-
-    elocation = StringField()
-    fpage = StringField()
-    fpage_sequence = StringField()
-    lpage = StringField()
+    "original_language": "pt",
+    "translated_languages": [
+        "en", "es"
+    ],
+    "publication_date": "2018-08-05T23:02:29.392990Z",
+    "type": "research-article",
+    "original_keywords": [
+        "keyword1", "keyword2", "keyword3", "keyword4"
+    ],
+    "translated_keywords": {
+        "en": ["keyword1", "keyword2", "keyword3", "keyword4"],
+        "es": ["keyword1", "keyword2", "keyword3", "keyword4"],
+    },
+    "elocation": "e1234555",
+    "first_page": "1",
+    "first_page_sequence": "a",
+    "last_page": "3",
 }
 ```
 
