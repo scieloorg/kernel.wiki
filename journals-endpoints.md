@@ -236,6 +236,7 @@ Retorna um journal com id igual ao valor de `:journal-id`:
     "social_networks": [],
     "online_submission_url": "http://mc04.manuscriptcentral.com/rsp-scielo",
     "logo_url": "",
+    "own_url": "",
     "metrics": "",
     "IDs": {
         "scimago": "scimago_id",
