@@ -98,15 +98,20 @@ Retorna um journal com id igual ao valor de `:journal-id`:
 *TODO*
 ```json
 {
+    "_id": UUID("ID"),
+    "acronym": "rsp",
     "title": "Revista de Saúde Pública",
-    "ISSN": 
-        {
-           "PRINT": "0034-8910",
-           "ONLINE": "1518-8787"
-        },
+    "pid": "0034-8910",
+    "issues_count": 999,
+    "issns": {
+        "print": "0034-8910",
+        "online": "1518-8787"
+    },
+    "previous_journal": "/journals/:journal_id",
+    "next_journal": "/journals/:journal_id",
     "title_iso": "Rev. Saúde Pública",
     "short_title": "Rev. saúde pública",
-    "mission": {
+    "missions": {
         "es": "Publicar y diseminar productos del trabajo científico relevantes para la Salud Pública",
         "pt": "Publicar e disseminar produtos do trabalho científico que sejam relevantes para a Saúde Pública",
         "en": "To publish and divulge scientific production on subjects of relevance to Public Health",
@@ -114,6 +119,44 @@ Retorna um journal com id igual ao valor de `:journal-id`:
     "subject_descriptors": ["SAUDE COLETIVA", "SAUDE PUBLICA", "MICROBIOLOGIA"],
     "subject_categories": ["PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH", "SOCIOLOGY"],
     "study_areas": ["Health Science"],
+
+    "timeline": {
+         ‘scl’: [
+             {
+                 "status": "in_progress"
+                 "timestamp": ‘2018-08-05T23:05:14.882129Z’
+             },
+             {
+                 "status": "current",
+                 "timestamp": ‘2018-08-05T23:05:14.882129Z’
+             },
+             {
+                 "status": "suspended"
+                 "timestamp": ‘2018-08-05T23:05:14.882129Z’
+                 "reason": "Indexing interrupted"
+             },
+             {
+                 "status": "suspended"
+                 "timestamp": ‘2018-08-05T23:05:14.882129Z’
+                 "reason": "Indexing interrupted by committee"
+             },
+             {
+                 "status": "suspended"
+                 "timestamp": ‘2018-08-05T23:05:14.882129Z’
+                 "reason": "Indexing interrupted by editor"
+             },
+             {
+                 "status": "ceased",
+                 "timestamp": ‘2018-08-05T23:05:14.882129Z’,
+                 "reason": "Journal is ceased"
+             },
+             {
+                 "status": "ceased",
+                 "timestamp": ‘2018-08-05T23:05:14.882129Z’,
+                 "reason": "Journal has changed the name"
+             },
+         ]
+     },
 
     "publishers": [
         {
@@ -149,8 +192,6 @@ Retorna um journal com id igual ao valor de `:journal-id`:
         },
     ],
 
-    "previous_journal_ref": "",
-    "next_journal_ref": "",
     "parallel_titles": [
         "Journal of Public Health",
     ],
@@ -162,9 +203,7 @@ Retorna um journal com id igual ao valor de `:journal-id`:
     "frequency" : "A",
     "model": "continuous",
     "foundation_date": "1967",
-    "initial_issue_number": "1",
-    "initial_issue_volume": "1",
-    "termination_date": "",
+    "ceased_date": "",
     "final_issue_number": "",
     "final_issue_volume": "",
     "index_at": [
@@ -193,6 +232,7 @@ Retorna um journal com id igual ao valor de `:journal-id`:
         "PubMed",
         "SSCI"
     ],
+    * TODO: Analisar os campos abaixo *
     "social_networks": [],
     "online_submission_url": "http://mc04.manuscriptcentral.com/rsp-scielo",
     "logo_url": "",
