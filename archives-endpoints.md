@@ -101,4 +101,7 @@ Retorna archives relacionado com o periódico cujo id igual ao valor de `:journa
 *TODO*
 
 #### Saída:
-*TODO*
+```json
+{
+}
+```
