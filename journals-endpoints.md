@@ -107,8 +107,13 @@ Retorna um journal com id igual ao valor de `:journal-id`:
         "print": "0034-8910",
         "online": "1518-8787"
     },
-    "previous_journal": "/journals/:journal_id",
-    "next_journal": "/journals/:journal_id",
+    "previous_journal": {
+        "title": "Former Title of Journal",
+    },
+    "next_journal": {
+        "title": "New Title of Journal",
+        "url": "/journals/:journal_id",
+    },
     "title_iso": "Rev. Saúde Pública",
     "short_title": "Rev. saúde pública",
     "missions": {
@@ -232,21 +237,17 @@ Retorna um journal com id igual ao valor de `:journal-id`:
         "PubMed",
         "SSCI"
     ],
-    * TODO: Analisar os campos abaixo *
-    "social_networks": [],
     "online_submission_url": "http://mc04.manuscriptcentral.com/rsp-scielo",
-    "logo_url": "",
-    "own_url": "",
-    "metrics": "",
-    "IDs": {
-        "scimago": "scimago_id",
-        "SeCS": "secs number",
-        "medline_code": "medline code",
-        "mediline_title": "Rev Saude Publica",
-        "national_code": "068227-6"
+    "logo_url": "https://ssm.scielo.org/media/asset/rsp/glogo.gif",
+    "external_ids": {
+        "scimago": {
+            "id": "scimago_id",
+            "url": "http://scimago.com/scimago_id",
+        },
+        "medline": {
+            "code": "medline_code",
+            "title": "Rev Saude Publica"
+        },
     },
-    "text languages": ["es", "pt", "en"],
-    "abstract languages": ["es", "pt", "en"],
-
 }
 ```
