@@ -103,23 +103,23 @@ Retorna archives relacionado com o periódico cujo id igual ao valor de `:journa
 #### Saída:
 ```json
 {
-    _id: UUID("ID"),
-    journal: "/journal/:journal_id",
-    cover_url: "https://revista.com/cover.gif",
-    volume: "21A",
-    number: "99B",
-    created: "2018-08-05T23:02:29.392990Z",
-    updated: "2018-08-05T23:02:29.392990Z",
-    type: "regular",    // suplemento, especial
-    complement: "1",
-    start_month: 2,
-    end_month: 5,
-    year: 2018,
-    legacy_label: "v21An99B",
-    order: 1,
-    pid: "S1234-13231331132132",
-    status: "public",
-    articles: [
+    "_id": UUID("ID"),
+    "journal": "/journal/:journal_id",
+    "cover_url": "https://revista.com/cover.gif",
+    "volume": "21A",
+    "number": "99B",
+    "created": "2018-08-05T23:02:29.392990Z",
+    "updated": "2018-08-05T23:02:29.392990Z",
+    "type": "regular",    // suplemento, especial
+    "complement": "1",
+    "start_month": 2,
+    "end_month": 5,
+    "year": 2018,
+    "legacy_label": "v21An99B",
+    "order": 1,
+    "pid": "S1234-13231331132132",
+    "status": "public",
+    "articles": [
         "documents/:doc_id",
         "documents/:doc_id",
         "documents/:doc_id",
