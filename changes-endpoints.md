@@ -39,23 +39,25 @@ Lista todos os artigos na base
 
 #### Filtros via querystring:
 - **collection**: acrônimo de coleção
-- **since**: data para filtrar mudanças com seq (maior ou igual que)
-- **until**: data para filtrar mudanças com seq (menor ou igual que)
+- **last_sequence**: último número sequencial de mudança obtida/aplicada
+- **limit**: limite máximo de registros de mudanças a serem obtidas
 
 #### Metadados do conjunto retornando:
 ```json
 {
-    "last_seq": "5-g1AAAAIreJyVkEsKwjAURZ-toI5cgq5A0sQ0OrI70XyppcaRY92J7kR3ojupaSPUUgotgRd4yTlwbw4A0zRUMLdnpaMkwmyF3Ily9xBwEIuiKLI05KOTW0wkV4rruP29UyGWbordzwKVxWBNOGMKZhertDlarbr5pOT3DV4gudUC9-MPJX9tpEAYx4TQASns2E24ucuJ7rXJSL1BbEgf3vTwpmedCZkYa7Pulck7Xt7x_usFU2aIHOD4eEfVTVA5KMGUkqhNZV-8_o5i",
-    "pending": 0,
+    "last_sequence": "1000",
+    "remaining_records": 50,
     "results": [
         {
             "changes": [
                 {
+                    "action": "ADD",
                     "rev": "2-7051cbe5c8faecd085a3fa619e6e6337"
                 }
             ],
+            "object_type": "journal",
             "id": "6478c2ae800dfc387396d14e1fc39626",
-            "seq": "3-g1AAAAG3eJzLYWBg4MhgTmHgz8tPSTV0MDQy1zMAQsMcoARTIkOS_P___7MSGXAqSVIAkkn2IFUZzIkMuUAee5pRqnGiuXkKA2dpXkpqWmZeagpu_Q4g_fGEbEkAqaqH2sIItsXAyMjM2NgUUwdOU_JYgCRDA5ACGjQfn30QlQsgKvcjfGaQZmaUmmZClM8gZhyAmHGfsG0PICrBPmQC22ZqbGRqamyIqSsLAAArcXo"
+            "seq": "1"
         },
         {
             "changes": [
@@ -65,7 +67,7 @@ Lista todos os artigos na base
             ],
             "deleted": true,
             "id": "5bbc9ca465f1b0fcd62362168a7c8831",
-            "seq": "4-g1AAAAHXeJzLYWBg4MhgTmHgz8tPSTV0MDQy1zMAQsMcoARTIkOS_P___7MymBMZc4EC7MmJKSmJqWaYynEakaQAJJPsoaYwgE1JM0o1TjQ3T2HgLM1LSU3LzEtNwa3fAaQ_HqQ_kQG3qgSQqnoUtxoYGZkZG5uS4NY8FiDJ0ACkgAbNx2cfROUCiMr9CJ8ZpJkZpaaZEOUziBkHIGbcJ2zbA4hKsA-ZwLaZGhuZmhobYurKAgCz33kh"
+            "seq": "2"
         },
         {
             "changes": [
