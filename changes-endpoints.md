@@ -62,24 +62,39 @@ Lista todos os artigos na base
         {
             "changes": [
                 {
+                    "action": "ADD",
                     "rev": "3-7379b9e515b161226c6559d90c4dc49f"
                 }
             ],
-            "deleted": true,
+            "object_type": "issue",
             "id": "5bbc9ca465f1b0fcd62362168a7c8831",
             "seq": "2"
         },
         {
             "changes": [
                 {
+                    "action": "DEL",
+                    "rev": "3-7379b9e515b161226c6559d90c4dc49f"
+                }
+            ],
+            "object_type": "document",
+            "id": "5bbc9ca465f1b0fcd62362168a7c8831",
+            "seq": "3"
+        },
+        {
+            "changes": [
+                {
+                    "action": "UPD",
                     "rev": "6-460637e73a6288cb24d532bf91f32969"
                 },
                 {
+                    "action": "ADD",
                     "rev": "5-eeaa298781f60b7bcae0c91bdedd1b87"
                 }
             ],
+            "object_type": "document",
             "id": "729eb57437745e506b333068fff665ae",
-            "seq": "5-g1AAAAIReJyVkE0OgjAQRkcwUVceQU9g-mOpruQm2tI2SLCuXOtN9CZ6E70JFmpCCCFCmkyTdt6bfJMDwDQNFcztWWkcY8JXyB2cu49AgFwURZGloRid3MMkEUoJHbXbOxVy6arc_SxQWQzRVHCuYHaxSpuj1aqbj0t-3-AlSrZakn78oeSvjRSIkIhSNiCFHbsKN3c50b02mURvEB-yD296eNOzzoRMRLRZ98rkHS_veGcC_nR-fGe1gaCaxihhjOI2lX0BhniHaA"
+            "seq": "4"
         }
     ]
 }
