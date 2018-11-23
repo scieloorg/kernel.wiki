@@ -179,7 +179,7 @@ Retorna um documento com id igual ao valor de `:doc-id`:
 ```
 
 ### PUT
-Registra um documento com id igual ao valor de `:doc-id`:
+Registra ou atualiza um documento com id igual ao valor de `:doc-id`:
 
 #### Entrada:
 ```
