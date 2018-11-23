@@ -298,6 +298,34 @@ Retorna os dados do *front* definidos no documento com id igual ao valor de `:do
 
 ## /documents/:doc-id/attachments
 
+### PUT
+Atualiza os attachments de `:doc-id`.
+
+#### Entrada:
+```json
+{
+  "id": "S0034-89102014000200347",
+  "attachments": {
+      "htmls" : [ 
+          {
+              "id": "1234567",
+              "timestamp": "2018-08-05T23:03:44.971230Z",
+              "lang" : "en",
+              "url" : "https://homolog.ssm.scielo.org/media/assets/bwho/v78n1/v78n1a24.html",
+          }
+      ],
+      "pdfs" : [ 
+          {
+              "id": "1234567",
+              "timestamp": "2018-08-05T23:03:44.971230Z",
+              "lang" : "en",
+              "url" : "https://homolog.ssm.scielo.org/media/assets/bwho/v78n1/v78n1a24.pdf",
+          }
+      ],
+  }
+}
+```
+
 ### GET
 Retorna a versão mais recente dos attachments do documento com id igual ao valor de `:doc-id`.
 
@@ -323,5 +351,16 @@ Retorna a versão mais recente dos attachments do documento com id igual ao valo
           }
       ],
   }
+}
+```
+
+### DELETE
+Deleta um attachment do documento `:doc-id`.
+
+#### Entrada:
+```json
+{
+  "id": "S0034-89102014000200347",
+  "attachment_id": "1234567",
 }
 ```
