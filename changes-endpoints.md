@@ -71,6 +71,29 @@ Lista todos os artigos na base
             "object_type": "document",
             "object_id": "729eb57437745e506b333068fff665ae",
             "seq": "4"
+        },
+        {
+            "changes": [
+                {
+                    "action": "ADD",
+                    "version": "1"
+                }
+            ],
+            "object_type": "document_attachment",
+            "object_id": "129eb57437745e506b333068fff665ae",
+            "seq": "5"
+        },
+        {
+            "changes": [
+                {
+                    "action": "ADD",
+                    "version": "1"
+                }
+            ],
+            "object_type": "document_attachment",
+            "object_id": "129eb57437745e506b333068fff665ae",
+            "document_id": "129eb57437745e506b333068fff665ae",
+            "seq": "5",
         }
     ]
 }
