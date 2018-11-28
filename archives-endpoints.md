@@ -46,7 +46,7 @@ Lista todos os archives(?) na base
             "per_page": 1000,
             "total_pages": 2,
             "prev": null,
-            "next": "/documents?page=2"
+            "next": "/archives?page=2"
         }
     }
 ...
