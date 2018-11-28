@@ -31,75 +31,8 @@
 ## /documents
 
 ### GET
-Lista todos os artigos na base
-
-#### Filtros via querystring:
-- **collection**: acrônimo de coleção
-- **since**: data para filtrar documentos com timestamp (maior ou igual que)
-- **until**: data para filtrar documentos com timestamp (menor ou igual que)
-
-#### Metadados do conjunto retornando:
-```json
-...
-    "meta": {
-        "total": 1234,
-        "filters": {
-            "since": null,
-            "until": null
-        },
-        "pages": {
-            "current": 1,
-            "per_page": 1000,
-            "total_pages": 2,
-            "prev": null,
-            "next": "/documents?page=2"
-        }
-    }
-...
-```
-
-- **total**: quantidade de objetos retornados;
-- **filters**: lista de filtros e valores aplicados;
-- **pages**: informações de paginação:
-  - **current**: pagina atual;
-  - **per_page**: quantidade de registro por página;
-  - **total_pages**: quantidade total de páginas;
-  - **prev**: URL da página anterior, se correponde. Caso contrario, deve ser `null`;
-  - **next**: URL da próxima página, se correponde. Caso contrario, deve ser `null`.
-
-#### Saída:
-```json
-{
-    "meta": {
-        "total": 1234,
-        "filters": {
-            "since": null,
-            "until": null
-        },
-        "pages": {
-            "current": 1,
-            "per_page": 1000,
-            "total_pages": 2,
-            "prev": null,
-            "next": "/documents?page=2"
-        }
-    },
-    "objects": [
-        {
-            "id": "S0034-89102014000200301",
-            "timestamp": "2018-08-05T23:02:29.392990Z"
-        },
-        {
-            "id": "S0034-89102014000200302",
-            "timestamp": "2018-08-11T20:20:20.392990Z"
-        },
-        {
-            "id": "S1234-89102014000200302",
-            "timestamp": "2018-08-11T20:20:20.392990Z"
-        }
-    ]
-}
-```
+Não existirá. 
+As listagens de documentos será via /archives/*
 
 
 ## /documents/:doc-id
