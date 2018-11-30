@@ -124,3 +124,51 @@
     }
 }
 ```
+
+Artigos _ahead of print_
+
+### Suplemento de número ( 31(2) Suplemento)
+
+```json
+{
+    "KEY" : "1516-3598.aop",
+    "ID" : "44631f1bd31c31e43316bd93ca318ff669c313",
+    "created" : ISODate("2002-09-14T15:20:53.122Z"),
+    "updated" : ISODate("2002-09-14T15:20:53.122Z"),
+    "items": [
+        "/documents/:1",
+        "/documents/:2",
+        "/documents/:3",
+        "/documents/:4",
+    ],
+    "metadata": {
+        "pid" : "1516-3598????",
+        "namespaces" : ["aop"],
+        "label" : "aop",
+    }
+}
+```
+
+Artigos _provisional PDF_
+
+### Suplemento de número ( 31(2) Suplemento)
+
+```json
+{
+    "KEY" : "1516-3598.provisional",
+    "ID" : "44631f1bd31c31e43316bd93ca318ff669c313",
+    "created" : ISODate("2002-09-14T15:20:53.122Z"),
+    "updated" : ISODate("2002-09-14T15:20:53.122Z"),
+    "items": [
+        "/documents/:1",
+        "/documents/:2",
+        "/documents/:3",
+        "/documents/:4",
+    ],
+    "metadata": {
+        "pid" : "1516-3598?????",
+        "namespaces" : ["provisional"],
+        "label" : "provisional",
+    }
+}
+```
