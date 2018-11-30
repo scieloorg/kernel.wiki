@@ -1,3 +1,60 @@
+### Periódico
+
+```json
+{
+    "KEY" : "0044-5967",
+    "ID" : "44631f1bd31c31e43316bd93ca318ff669c313",
+    "created" : ISODate("2002-09-14T15:20:53.122Z"),
+    "updated" : ISODate("2002-09-14T15:20:53.122Z"),
+    "items": [
+        "/documents-bundle/:1",
+        "/documents-bundle/:2",
+        "/documents-bundle/:3",
+        "/documents-bundle/:4",
+    ],
+    "metadata": {
+        "pid" : "0044-5967",
+        "namespaces" : ["0044-5967"],
+        "label" : "0044-5967",
+        "title": "Acta Amazonica",
+        "mission": {
+            "pt": "Publicar trabajos científicos originales sobre Amazonia.",
+            "es": "Publicar trabalhos científicos originais sobre a Amazonia.",
+            "en": "To publish original scientific papers about Amazonia.",
+        },
+        "subject-area": 
+            ["Agricultural Sciences",
+             "Biological Sciences",
+             "Exact and Earth Sciences",
+             "Health Sciences"],
+        "subject-categories": ["AGRONOMY", "BIOLOGY", "ZOOLOGY"],
+        "descriptors": ["CI�NCIAS PURAS, CI�NCIAS APLICADAS, TECNOLOGIA"],
+        "indexed_at": [
+            "American Institute of Biological Science ",
+            "Biological Abstracts ",
+            "Biosciences Information Service ",
+            "BIREME ",
+            "CAB Abstracts ",
+            "LILACS",
+            "Cambridge Scientific Abstracts Service ",
+            "Chemical Abstracts ",
+            "Current Awareness ",
+            "SoilCD ",
+            "TreeCD ",
+            "University Microfilms International ",
+            "Zoological Records ",
+            "Science Citation Index Expanded. Current Contents - Agriculture, Biology & Environmental Sciences",
+            "BIOSIS Previews"
+            ],
+        "ISSN": {'PRINT': '0044-5967', 'ONLINE': '1809-4392'},
+        "submission": "http://mc04.manuscriptcentral.com/aa-scielo",
+        "creation_year": "1971",
+        "frequency": 'B',
+    }
+}
+```
+
+
 ### Fascículos Regulares
 
 ```json
