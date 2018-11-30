@@ -1,0 +1,126 @@
+### Fascículo Regular
+
+```json
+{
+    "KEY" : "0102-311X.2018.v34n9",
+    "ID" : "4467f1bd7c7e4376bd93ca78ff669c73",
+    "created" : ISODate("2018-09-14T15:20:53.122Z"),
+    "updated" : ISODate("2018-09-14T15:20:53.122Z"),
+    "items": [
+        "/documents/:1",
+        "/documents/:2",
+        "/documents/:3",
+        "/documents/:4",
+    ],
+    "metadata": {
+        "pid" : "0102-311X20180009",
+        "namespaces" : ["34", "9"],
+        "year" : 2018,
+        "label" : "v34n9",
+        "volume": "34",
+        "number": "9",
+    }
+}
+```
+
+### Suplemento de Volume (47 Suplemento 1)
+
+```json
+{
+    "KEY" : "0034-8910.2013.v47s1",
+    "ID" : "4467f1bd7c7e4376bd93ca78ff669c73",
+    "created" : ISODate("2013-09-14T15:20:53.122Z"),
+    "updated" : ISODate("2013-09-14T15:20:53.122Z"),
+    "items": [
+        "/documents/:1",
+        "/documents/:2",
+        "/documents/:3",
+        "/documents/:4",
+    ],
+    "metadata": {
+        "pid" : "0034-891020130009",
+        "namespaces" : ["47", "", "s1"],
+        "year" : 2013,
+        "label" : "v47s1",
+        "volume": "47",
+        "suppl": "1",
+    }
+}
+```
+
+### Suplemento de volume (23 Suplemento)
+
+```json
+{
+    "KEY" : "0101-2061.2003.v23s1",
+    "ID" : "4467f1bd7c7e4376bd93ca78ff669c73",
+    "created" : ISODate("2003-09-14T15:20:53.122Z"),
+    "updated" : ISODate("2003-09-14T15:20:53.122Z"),
+    "items": [
+        "/documents/:1",
+        "/documents/:2",
+        "/documents/:3",
+        "/documents/:4",
+    ],
+    "metadata": {
+        "pid" : "0101-206120030009",
+        "namespaces" : ["23", "", "s"],
+        "year" : 2003,
+        "label" : "v23s",
+        "volume": "23",
+        "suppl": "",
+    }
+}
+```
+
+### Suplemento de número ( 7(3) Suplemento 1)
+
+```json
+{
+    "KEY" : "0044-5967.1977.v7n3s1",
+    "ID" : "4467f1bd7c7e4376bd93ca78ff669c73",
+    "created" : ISODate("1977-09-14T15:20:53.122Z"),
+    "updated" : ISODate("1977-09-14T15:20:53.122Z"),
+    "items": [
+        "/documents/:1",
+        "/documents/:2",
+        "/documents/:3",
+        "/documents/:4",
+    ],
+    "metadata": {
+        "pid" : "0044-596719770009",
+        "namespaces" : ["7", "3", "s1"],
+        "year" : 1977,
+        "label" : "v7n3s1",
+        "volume": "7",
+        "number": "3",
+        "suppl": "1",
+    }
+}
+```
+
+### Suplemento de número ( 31(2) Suplemento)
+
+```json
+{
+    "KEY" : "1516-3598.2002.v31n2s1",
+    "ID" : "44631f1bd31c31e43316bd93ca318ff669c313",
+    "created" : ISODate("2002-09-14T15:20:53.122Z"),
+    "updated" : ISODate("2002-09-14T15:20:53.122Z"),
+    "items": [
+        "/documents/:1",
+        "/documents/:2",
+        "/documents/:3",
+        "/documents/:4",
+    ],
+    "metadata": {
+        "pid" : "1516-3598120020009",
+        "namespaces" : ["31", "2", "s"],
+        "year" : 2002,
+        "label" : "v31n2s",
+        "volume": "31",
+        "number": "2",
+        "suppl": "",
+    }
+}
+```
