@@ -1,4 +1,4 @@
-### Fascículo Regular
+### Fascículos Regulares
 
 ```json
 {
@@ -22,6 +22,38 @@
     }
 }
 ```
+
+```json
+{
+    "KEY" : "0104-0707.2006.v15n2",
+    "ID" : "44615f1bd15c15e43156bd93ca158ff669c153",
+    "created" : ISODate("2006-09-14T15:20:53.122Z"),
+    "updated" : ISODate("2006-09-14T15:20:53.122Z"),
+    "items": [
+        "/documents/:1",
+        "/documents/:2",
+        "/documents/:3",
+        "/documents/:4",
+    ],
+    "metadata": {
+        "pid" : "0104-0707120060009",
+        "namespaces" : ["15", "2"],
+        "year" : 2006,
+        "label" : "v15n2",
+        "volume": "15",
+        "number": "2",
+        "issue-title": {
+            "es": "La convergencia cuidado-educación: dobles desafios a la práctica de la
+enfermería y salud",
+            "pt": "A convergência cuidado-educação: duplos desafios à prática da enfermagem e
+saúde",
+            "en": "Convergence, educational care: double challenges for the practice of nursing
+and health care",        
+        }
+    },
+}
+```
+
 
 ### Suplemento de Volume (47 Suplemento 1)
 
