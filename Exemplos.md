@@ -127,6 +127,8 @@
 
 ### Fascículos Regulares
 
+#### Fascículo Regular 1
+
 ```json
 {
     "ID" : "0102-311X.2018.v34n9",
@@ -148,6 +150,8 @@
     }
 }
 ```
+
+#### Fascículo Regular - com título
 
 ```json
 {
