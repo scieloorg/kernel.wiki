@@ -47,7 +47,7 @@
             "Science Citation Index Expanded. Current Contents - Agriculture, Biology & Environmental Sciences",
             "BIOSIS Previews"
             ],
-        "ISSN": {'PRINT': '0044-5967', 'ONLINE': '1809-4392'},
+        "ISSN": {"PRINT": "0044-5967", "ONLINE": "1809-4392"},
         "submission": "http://mc04.manuscriptcentral.com/aa-scielo",
         "creation_year": "1971",
         "frequency": 'B',
