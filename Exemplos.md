@@ -2,8 +2,7 @@
 
 ```json
 {
-    "KEY" : "0044-5967",
-    "ID" : "44631f1bd31c31e43316bd93ca318ff669c313",
+    "ID" : "0044-5967",
     "created" : ISODate("2002-09-14T15:20:53.122Z"),
     "updated" : ISODate("2002-09-14T15:20:53.122Z"),
     "items": [
@@ -129,8 +128,7 @@
 
 ```json
 {
-    "KEY" : "0102-311X.2018.v34n9",
-    "ID" : "4467f1bd7c7e4376bd93ca78ff669c73",
+    "ID" : "0102-311X.2018.v34n9",
     "created" : ISODate("2018-09-14T15:20:53.122Z"),
     "updated" : ISODate("2018-09-14T15:20:53.122Z"),
     "items": [
@@ -152,8 +150,7 @@
 
 ```json
 {
-    "KEY" : "0104-0707.2006.v15n2",
-    "ID" : "44615f1bd15c15e43156bd93ca158ff669c153",
+    "ID" : "0104-0707.2006.v15n2",
     "created" : ISODate("2006-09-14T15:20:53.122Z"),
     "updated" : ISODate("2006-09-14T15:20:53.122Z"),
     "items": [
@@ -186,8 +183,7 @@ and health care",
 
 ```json
 {
-    "KEY" : "0034-8910.2013.v47s1",
-    "ID" : "4467f1bd7c7e4376bd93ca78ff669c73",
+    "ID" : "0034-8910.2013.v47s1",
     "created" : ISODate("2013-09-14T15:20:53.122Z"),
     "updated" : ISODate("2013-09-14T15:20:53.122Z"),
     "items": [
@@ -211,8 +207,7 @@ and health care",
 
 ```json
 {
-    "KEY" : "0101-2061.2003.v23s1",
-    "ID" : "4467f1bd7c7e4376bd93ca78ff669c73",
+    "ID" : "0101-2061.2003.v23s1",
     "created" : ISODate("2003-09-14T15:20:53.122Z"),
     "updated" : ISODate("2003-09-14T15:20:53.122Z"),
     "items": [
@@ -236,8 +231,7 @@ and health care",
 
 ```json
 {
-    "KEY" : "0044-5967.1977.v7n3s1",
-    "ID" : "4467f1bd7c7e4376bd93ca78ff669c73",
+    "ID" : "0044-5967.1977.v7n3s1",
     "created" : ISODate("1977-09-14T15:20:53.122Z"),
     "updated" : ISODate("1977-09-14T15:20:53.122Z"),
     "items": [
@@ -262,8 +256,7 @@ and health care",
 
 ```json
 {
-    "KEY" : "1516-3598.2002.v31n2s1",
-    "ID" : "44631f1bd31c31e43316bd93ca318ff669c313",
+    "ID" : "1516-3598.2002.v31n2s1",
     "created" : ISODate("2002-09-14T15:20:53.122Z"),
     "updated" : ISODate("2002-09-14T15:20:53.122Z"),
     "items": [
@@ -290,8 +283,7 @@ Artigos _ahead of print_
 
 ```json
 {
-    "KEY" : "1516-3598.aop",
-    "ID" : "44631f1bd31c31e43316bd93ca318ff669c313",
+    "ID" : "1516-3598.aop",
     "created" : ISODate("2002-09-14T15:20:53.122Z"),
     "updated" : ISODate("2002-09-14T15:20:53.122Z"),
     "items": [
@@ -314,8 +306,7 @@ Artigos _provisional PDF_
 
 ```json
 {
-    "KEY" : "1516-3598.provisional",
-    "ID" : "44631f1bd31c31e43316bd93ca318ff669c313",
+    "ID" : "1516-3598.provisional",
     "created" : ISODate("2002-09-14T15:20:53.122Z"),
     "updated" : ISODate("2002-09-14T15:20:53.122Z"),
     "items": [
