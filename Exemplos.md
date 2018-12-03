@@ -277,9 +277,7 @@ and health care",
 }
 ```
 
-Artigos _ahead of print_
-
-### Suplemento de número ( 31(2) Suplemento)
+### Artigos _ahead of print_
 
 ```json
 {
@@ -300,9 +298,7 @@ Artigos _ahead of print_
 }
 ```
 
-Artigos _provisional PDF_
-
-### Suplemento de número ( 31(2) Suplemento)
+### Artigos _provisional PDF_
 
 ```json
 {
