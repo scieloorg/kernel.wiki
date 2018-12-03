@@ -1,3 +1,5 @@
+## Exemplo de journal
+
 ### Periódico
 
 ```json
