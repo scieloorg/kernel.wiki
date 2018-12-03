@@ -182,8 +182,6 @@ Retorna os dados do *front* definidos no documento com id igual ao valor de `:do
 {
     "id": "123456",
     "pid": "S189128918298",
-    "journal": "/journals/:journal_id",
-    "archive": "/archives/:journal_id/:year/:issue_id",
     "original_title": "Título do Artigo",
     "translated_titles": {
         "en": "Title",
@@ -232,13 +230,29 @@ Retorna os dados do *front* definidos no documento com id igual ao valor de `:do
 ## /documents/:doc-id/attachments
 
 ### PUT
-Atualiza os attachments de `:doc-id`.
+Atualiza os attachments de `:doc-id`. Attachments são representações do artigo, diferente do que são os ativos digitais, que são conteúdos parte do artigo.
 
 #### Entrada:
 ```json
 {
   "id": "S0034-89102014000200347",
   "attachments": {
+      "transcription": [
+          {
+              "id": "1234567",
+              "timestamp": "2018-08-05T23:03:44.971230Z",
+              "lang" : "en",
+              "url" : "https://homolog.ssm.scielo.org/media/assets/bwho/v78n1/v78n1a24.mp3",
+              "mimetype": "application/mp3"
+          },
+          {
+              "id": "1234567",
+              "timestamp": "2018-08-05T23:03:44.971230Z",
+              "lang" : "en",
+              "url" : "https://homolog.ssm.scielo.org/media/assets/bwho/v78n1/v78n1a24.avi",
+              "mimetype": "application/avi"
+          },
+      ]
       "htmls" : [ 
           {
               "id": "1234567",
@@ -267,7 +281,23 @@ Retorna a versão mais recente dos attachments do documento com id igual ao valo
 {
   "id": "S0034-89102014000200347",
   "attachments": {
-      "htmls" : [ 
+      "transcription": [
+          {
+              "id": "1234567",
+              "timestamp": "2018-08-05T23:03:44.971230Z",
+              "lang" : "en",
+              "url" : "https://homolog.ssm.scielo.org/media/assets/bwho/v78n1/v78n1a24.mp3",
+              "mimetype": "application/mp3"
+          },
+          {
+              "id": "1234567",
+              "timestamp": "2018-08-05T23:03:44.971230Z",
+              "lang" : "en",
+              "url" : "https://homolog.ssm.scielo.org/media/assets/bwho/v78n1/v78n1a24.avi",
+              "mimetype": "application/avi"
+          },
+      ]
+       "htmls" : [ 
           {
               "id": "1234567",
               "timestamp": "2018-08-05T23:03:44.971230Z",
