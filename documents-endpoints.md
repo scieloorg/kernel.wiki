@@ -32,7 +32,7 @@
 
 ### GET
 Não existirá. 
-As listagens de documentos será via /archives/*
+As listagens de documentos será via /documents-bundle/*
 
 
 ## /documents/:doc-id
