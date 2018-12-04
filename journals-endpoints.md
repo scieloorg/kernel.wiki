@@ -34,7 +34,7 @@ Retorna um journal com id igual ao valor de `:journal-id`:
 *TODO*
 ```json
 {
-    "_id": UUID("ID"),
+    "_id": "ID",
     "acronym": "rsp",
     "title": "Revista de Saúde Pública",
     "pid": "0034-8910",
@@ -62,7 +62,7 @@ Retorna um journal com id igual ao valor de `:journal-id`:
     "study_areas": ["Health Science"],
 
     "timeline": {
-         ‘scl’: [
+         "scl": [
              {
                  "status": "in_progress"
                  "timestamp": ‘2018-08-05T23:05:14.882129Z’
