@@ -252,7 +252,7 @@ Atualiza os attachments de `:doc-id`. Attachments são representações do artig
               "url" : "https://homolog.ssm.scielo.org/media/assets/bwho/v78n1/v78n1a24.avi",
               "mimetype": "application/avi"
           },
-      ]
+      ],
       "htmls": [ 
           {
               "id": "1234567",
@@ -296,8 +296,8 @@ Retorna a versão mais recente dos attachments do documento com id igual ao valo
               "url" : "https://homolog.ssm.scielo.org/media/assets/bwho/v78n1/v78n1a24.avi",
               "mimetype": "application/avi"
           },
-      ]
-       "htmls": [ 
+      ],
+      "htmls": [ 
           {
               "id": "1234567",
               "timestamp": "2018-08-05T23:03:44.971230Z",
