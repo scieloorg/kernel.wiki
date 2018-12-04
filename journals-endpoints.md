@@ -34,156 +34,122 @@ Retorna um journal com id igual ao valor de `:journal-id`:
 *TODO*
 ```json
 {
-    "_id": "ID",
-    "acronym": "rsp",
-    "title": "Revista de Saúde Pública",
-    "pid": "0034-8910",
-    "issues_count": 999,
-    "issns": {
-        "print": "0034-8910",
-        "online": "1518-8787"
-    },
-    "previous_journal": {
-        "title": "Former Title of Journal",
-    },
-    "next_journal": {
-        "title": "New Title of Journal",
-        "url": "/journals/:journal_id",
-    },
-    "title_iso": "Rev. Saúde Pública",
-    "short_title": "Rev. saúde pública",
-    "missions": {
-        "es": "Publicar y diseminar productos del trabajo científico relevantes para la Salud Pública",
-        "pt": "Publicar e disseminar produtos do trabalho científico que sejam relevantes para a Saúde Pública",
-        "en": "To publish and divulge scientific production on subjects of relevance to Public Health",
-    },
-    "subject_descriptors": ["SAUDE COLETIVA", "SAUDE PUBLICA", "MICROBIOLOGIA"],
-    "subject_categories": ["PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH", "SOCIOLOGY"],
-    "study_areas": ["Health Science"],
-
-    "timeline": {
-         "scl": [
-             {
-                 "status": "in_progress"
-                 "timestamp": ‘2018-08-05T23:05:14.882129Z’
-             },
-             {
-                 "status": "current",
-                 "timestamp": ‘2018-08-05T23:05:14.882129Z’
-             },
-             {
-                 "status": "suspended"
-                 "timestamp": ‘2018-08-05T23:05:14.882129Z’
-                 "reason": "Indexing interrupted"
-             },
-             {
-                 "status": "suspended"
-                 "timestamp": ‘2018-08-05T23:05:14.882129Z’
-                 "reason": "Indexing interrupted by committee"
-             },
-             {
-                 "status": "suspended"
-                 "timestamp": ‘2018-08-05T23:05:14.882129Z’
-                 "reason": "Indexing interrupted by editor"
-             },
-             {
-                 "status": "ceased",
-                 "timestamp": ‘2018-08-05T23:05:14.882129Z’,
-                 "reason": "Journal is ceased"
-             },
-             {
-                 "status": "ceased",
-                 "timestamp": ‘2018-08-05T23:05:14.882129Z’,
-                 "reason": "Journal has changed the name"
-             },
-         ]
-     },
-
-    "publishers": [
-        {
-            "name": "Faculdade de Saúde Pública da Universidade de São Paulo",
-            "country": "Brasil",
-            "state": "SP",
-            "city": "São Paulo",
-            "address": "Avenida Dr. Arnaldo, 715\n01246-904 São Paulo SP Brazil",
-            "phone_number": "+55 11 3061-7985",
-            "email": "revsp@usp.br",
-            "enable_contact": "true",
-        },
+    "ID": "0044-5967",
+    "created": "2002-09-14T15:20:53.122Z",
+    "updated": "2002-09-14T15:20:53.122Z",
+    "items": [
+        "/documents-bundle/:1",
+        "/documents-bundle/:2",
+        "/documents-bundle/:3",
+        "/documents-bundle/:4",
     ],
-    "sponsors": [ 
-        {
-            "name": "Faculdade de Saúde Pública da Universidade de São Paulo",
-            "logo": "http://www.fsp.usp.br/site/wp-content/themes/faculdade/inc/imgs/logo-topo.png",
+    "metadata": {
+        "pid": "0044-5967",
+        "namespaces": ["0044-5967"],
+        "acronym": "rsp",
+        "label": "0044-5967",
+        "title": "Acta Amazonica",
+        "parallel_titles": [
+            "Journal of Public Health",
+        ],
+        "other_titles": [
+            "Journal of Public Health",
+            "Rev. Saúde Pública",
+            "Rev. saúde pública",
+        ],
+        "title_iso": "Rev. Saúde Pública",
+        "short_title": "Rev. saúde pública",
+        "ISSN": {
+            "PRINT": "0044-5967",
+            "ONLINE": "1809-4392"
         },
-        {
-            "name": "Faculdade de Saúde Pública da Universidade de São Paulo",
-            "logo": "http://www.fsp.usp.br/site/wp-content/themes/faculdade/inc/imgs/logo-topo.png",
+        "foundation_date": "1967",
+        "ceased_date": "",
+        "final_issue_number": "",
+        "final_issue_volume": "",
+        "previous_journal": {
+            "title": "Former Title of Journal",
         },
-    ],
-    "copyright": [
-        {
-            "holder": "Faculdade de Saúde Pública da Universidade de São Paulo",
-            "initial_date": "2017",
+        "next_journal": {
+            "title": "New Title of Journal",
+            "url": "/journals/:journal_id",
         },
-        {
-            "holder": "Faculdade de Saúde Pública da Universidade de São Paulo",
-            "initial_date": "2015",
-            "final_date": "2016",
+        "mission": {
+            "pt": "Publicar trabajos científicos originales sobre Amazonia.",
+            "es": "Publicar trabalhos científicos originais sobre a Amazonia.",
+            "en": "To publish original scientific papers about Amazonia.",
         },
-    ],
-
-    "parallel_titles": [
-        "Journal of Public Health",
-    ],
-    "other_titles": [
-        "Journal of Public Health",
-        "Rev. Saúde Pública",
-        "Rev. saúde pública",
-     ],
-    "frequency" : "A",
-    "model": "continuous",
-    "foundation_date": "1967",
-    "ceased_date": "",
-    "final_issue_number": "",
-    "final_issue_volume": "",
-    "index_at": [
-        "CAB-Health",
-        "EMBASE",
-        "Popline",
-        "LILACS",
-        "AdSaúde",
-        "DOCPAL",
-        "Abstracts on Hygiene and Communicable Diseases",
-        "Abstracts on Zooparasitology",
-        "Biological Abstracts",
-        "Current Contents/Social & Behavioral Science",
-        "entomology Abstracts",
-        "Excerpta Medica",
-        "Index Medicus",
-        "Microbiology Abstracts",
-        "Nutrition Abstracts and Reviews-SeriesB",
-        "Review Medical Veterinary entomology",
-        "Safety Science Abstracts Journal",
-        "Social Science Citation Index",
-        "Tropical Diseases Bulletin",
-        "Veterinary Bulletin",
-        "Virology Abstracts",
-        "ISI",
-        "PubMed",
-        "SSCI"
-    ],
-    "online_submission_url": "http://mc04.manuscriptcentral.com/rsp-scielo",
-    "logo_url": "https://ssm.scielo.org/media/asset/rsp/glogo.gif",
-    "external_ids": {
-        "scimago": {
-            "id": "scimago_id",
-            "url": "http://scimago.com/scimago_id",
+        "subject-area": ["Agricultural Sciences",
+            "Biological Sciences",
+            "Exact and Earth Sciences",
+            "Health Sciences"
+        ],
+        "subject-categories": ["AGRONOMY", "BIOLOGY", "ZOOLOGY"],
+        "descriptors": ["CI�NCIAS PURAS, CI�NCIAS APLICADAS, TECNOLOGIA"],
+        "indexed_at": [
+            "American Institute of Biological Science ",
+            "Biological Abstracts ",
+            "Biosciences Information Service ",
+            "BIREME ",
+            "CAB Abstracts ",
+            "LILACS",
+            "Cambridge Scientific Abstracts Service ",
+            "Chemical Abstracts ",
+            "Current Awareness ",
+            "SoilCD ",
+            "TreeCD ",
+            "University Microfilms International ",
+            "Zoological Records ",
+            "Science Citation Index Expanded. Current Contents - Agriculture, Biology & Environmental Sciences",
+            "BIOSIS Previews"
+        ],
+        "external_ids": {
+            "scimago": {
+                "id": "scimago_id",
+                "url": "http://scimago.com/scimago_id",
+            },
+            "medline": {
+                "code": "medline_code",
+                "title": "Rev Saude Publica"
+            },
         },
-        "medline": {
-            "code": "medline_code",
-            "title": "Rev Saude Publica"
-        },
-    },
+        "frequency": "B",
+        "model": "continuous",
+        "publishers": [
+            {
+                "name": "Faculdade de Saúde Pública da Universidade de São Paulo",
+                "country": "Brasil",
+                "state": "SP",
+                "city": "São Paulo",
+                "address": "Avenida Dr. Arnaldo, 715\n01246-904 São Paulo SP Brazil",
+                "phone_number": "+55 11 3061-7985",
+                "email": "revsp@usp.br",
+                "enable_contact": "true",
+            },
+        ],
+        "sponsors": [
+            {
+                "name": "Faculdade de Saúde Pública da Universidade de São Paulo",
+                "logo": "http://www.fsp.usp.br/site/wp-content/themes/faculdade/inc/imgs/logo-topo.png",
+            },
+            {
+                "name": "Faculdade de Saúde Pública da Universidade de São Paulo",
+                "logo": "http://www.fsp.usp.br/site/wp-content/themes/faculdade/inc/imgs/logo-topo.png",
+            },
+        ],
+        "copyright": [
+            {
+                "holder": "Faculdade de Saúde Pública da Universidade de São Paulo",
+                "initial_date": "2017",
+            },
+            {
+                "holder": "Faculdade de Saúde Pública da Universidade de São Paulo",
+                "initial_date": "2015",
+                "final_date": "2016",
+            },
+        ],
+        "logo_url": "https://ssm.scielo.org/media/asset/rsp/glogo.gif",
+        "online_submission_url": "http://mc04.manuscriptcentral.com/rsp-scielo",
+    }
 }
 ```
