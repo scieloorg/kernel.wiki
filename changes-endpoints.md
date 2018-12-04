@@ -42,7 +42,7 @@ Lista todos os artigos na base
                     "action": "ADD",
                 }
             ],
-            "object_type": "issue",
+            "object_type": "bundle",
             "object_id": "5bbc9ca465f1b0fcd62362168a7c8831",
             "seq": "2"
         },
