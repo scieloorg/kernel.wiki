@@ -6,9 +6,9 @@ Na primeira iteração devemos nos preocupar em satisfazer as expectativas do ti
 
 ```json
 {
-    "ID" : "0044-5967",
-    "created" : ISODate("2002-09-14T15:20:53.122Z"),
-    "updated" : ISODate("2002-09-14T15:20:53.122Z"),
+    "ID": "0044-5967",
+    "created": ISODate("2002-09-14T15:20:53.122Z"),
+    "updated": ISODate("2002-09-14T15:20:53.122Z"),
     "items": [
         "/documents-bundle/:1",
         "/documents-bundle/:2",
@@ -16,20 +16,20 @@ Na primeira iteração devemos nos preocupar em satisfazer as expectativas do ti
         "/documents-bundle/:4",
     ],
     "metadata": {
-        "pid" : "0044-5967",
-        "namespaces" : ["0044-5967"],
-        "label" : "0044-5967",
+        "pid": "0044-5967",
+        "namespaces": ["0044-5967"],
+        "label": "0044-5967",
         "title": "Acta Amazonica",
         "mission": {
             "pt": "Publicar trabajos científicos originales sobre Amazonia.",
             "es": "Publicar trabalhos científicos originais sobre a Amazonia.",
             "en": "To publish original scientific papers about Amazonia.",
         },
-        "subject-area": 
-            ["Agricultural Sciences",
-             "Biological Sciences",
-             "Exact and Earth Sciences",
-             "Health Sciences"],
+        "subject-area": ["Agricultural Sciences",
+            "Biological Sciences",
+            "Exact and Earth Sciences",
+            "Health Sciences"
+        ],
         "subject-categories": ["AGRONOMY", "BIOLOGY", "ZOOLOGY"],
         "descriptors": ["CI�NCIAS PURAS, CI�NCIAS APLICADAS, TECNOLOGIA"],
         "indexed_at": [
@@ -48,13 +48,15 @@ Na primeira iteração devemos nos preocupar em satisfazer as expectativas do ti
             "Zoological Records ",
             "Science Citation Index Expanded. Current Contents - Agriculture, Biology & Environmental Sciences",
             "BIOSIS Previews"
-            ],
-        "ISSN": {"PRINT": "0044-5967", "ONLINE": "1809-4392"},
+        ],
+        "ISSN": {
+            "PRINT": "0044-5967",
+            "ONLINE": "1809-4392"
+        },
         "submission": "http://mc04.manuscriptcentral.com/aa-scielo",
         "creation_year": "1971",
         "frequency": "B",
- "publishers": [
-        {
+        "publishers": [{
             "name": "Faculdade de Saúde Pública da Universidade de São Paulo",
             "country": "Brasil",
             "state": "SP",
@@ -63,65 +65,62 @@ Na primeira iteração devemos nos preocupar em satisfazer as expectativas do ti
             "phone_number": "+55 11 3061-7985",
             "email": "revsp@usp.br",
             "enable_contact": "true",
-        },
-    ],
-    "sponsors": [ 
-        {
-            "name": "Faculdade de Saúde Pública da Universidade de São Paulo",
-            "logo": "http://www.fsp.usp.br/site/wp-content/themes/faculdade/inc/imgs/logo-topo.png",
-        },
-        {
-            "name": "Faculdade de Saúde Pública da Universidade de São Paulo",
-            "logo": "http://www.fsp.usp.br/site/wp-content/themes/faculdade/inc/imgs/logo-topo.png",
-        },
-    ],
-    "copyright": [
-        {
-            "holder": "Faculdade de Saúde Pública da Universidade de São Paulo",
-            "initial_date": "2017",
-        },
-        {
-            "holder": "Faculdade de Saúde Pública da Universidade de São Paulo",
-            "initial_date": "2015",
-            "final_date": "2016",
-        },
-    ],
+        }, ],
+        "sponsors": [{
+                "name": "Faculdade de Saúde Pública da Universidade de São Paulo",
+                "logo": "http://www.fsp.usp.br/site/wp-content/themes/faculdade/inc/imgs/logo-topo.png",
+            },
+            {
+                "name": "Faculdade de Saúde Pública da Universidade de São Paulo",
+                "logo": "http://www.fsp.usp.br/site/wp-content/themes/faculdade/inc/imgs/logo-topo.png",
+            },
+        ],
+        "copyright": [{
+                "holder": "Faculdade de Saúde Pública da Universidade de São Paulo",
+                "initial_date": "2017",
+            },
+            {
+                "holder": "Faculdade de Saúde Pública da Universidade de São Paulo",
+                "initial_date": "2015",
+                "final_date": "2016",
+            },
+        ],
 
-    "parallel_titles": [
-        "Journal of Public Health",
-    ],
-    "other_titles": [
-        "Journal of Public Health",
-        "Rev. Saúde Pública",
-        "Rev. saúde pública",
-     ],
-    "model": "continuous",
-    "foundation_date": "1967",
-    "ceased_date": "",
-    "final_issue_number": "",
-    "final_issue_volume": "",
-    "online_submission_url": "http://mc04.manuscriptcentral.com/rsp-scielo",
-    "logo_url": "https://ssm.scielo.org/media/asset/rsp/glogo.gif",
-    "external_ids": {
-        "scimago": {
-            "id": "scimago_id",
-            "url": "http://scimago.com/scimago_id",
+        "parallel_titles": [
+            "Journal of Public Health",
+        ],
+        "other_titles": [
+            "Journal of Public Health",
+            "Rev. Saúde Pública",
+            "Rev. saúde pública",
+        ],
+        "model": "continuous",
+        "foundation_date": "1967",
+        "ceased_date": "",
+        "final_issue_number": "",
+        "final_issue_volume": "",
+        "online_submission_url": "http://mc04.manuscriptcentral.com/rsp-scielo",
+        "logo_url": "https://ssm.scielo.org/media/asset/rsp/glogo.gif",
+        "external_ids": {
+            "scimago": {
+                "id": "scimago_id",
+                "url": "http://scimago.com/scimago_id",
+            },
+            "medline": {
+                "code": "medline_code",
+                "title": "Rev Saude Publica"
+            },
         },
-        "medline": {
-            "code": "medline_code",
-            "title": "Rev Saude Publica"
+        "acronym": "rsp",
+        "previous_journal": {
+            "title": "Former Title of Journal",
         },
-    },
-    "acronym": "rsp",
-    "previous_journal": {
-        "title": "Former Title of Journal",
-    },
-    "next_journal": {
-        "title": "New Title of Journal",
-        "url": "/journals/:journal_id",
-    },
-    "title_iso": "Rev. Saúde Pública",
-    "short_title": "Rev. saúde pública",
+        "next_journal": {
+            "title": "New Title of Journal",
+            "url": "/journals/:journal_id",
+        },
+        "title_iso": "Rev. Saúde Pública",
+        "short_title": "Rev. saúde pública",
     }
 }
 ```
