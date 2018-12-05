@@ -2,6 +2,8 @@
 
 ### Periódico
 
+Na primeira iteração devemos nos preocupar em satisfazer as expectativas do tipo `Journal` do opac_schema: https://github.com/scieloorg/opac_schema/blob/master/opac_schema/v1/models.py#L304
+
 ```json
 {
     "ID" : "0044-5967",
