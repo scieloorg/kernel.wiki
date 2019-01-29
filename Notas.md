@@ -6,3 +6,6 @@ Para organizar/agrupar os vários fascículos, aop e provisional PDFs (ou outras
 * 2018.30.spe1 (ano 2018, volume 30, especial 1)
 * aop (aop)
 
+--- 
+
+* Verificar e avaliar a necessidade de ter uma lista de nomes indexadores e ids externos
