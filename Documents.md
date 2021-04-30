@@ -6,6 +6,12 @@ serão removidas.
 
 `GET /documents/{doc}/front`
 
+### Parâmetros
+
+| Nome   | Tipo   | Contexto | Descrição                                                 |
+|--------|--------|----------|-----------------------------------------------------------|
+| accept | string | header   | É opcional. O único valor suportado é `application/json`. | 
+
 ### Exemplos
 
 Shell
