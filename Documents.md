@@ -12,6 +12,7 @@ Shell
 
 ```bash
 curl \
+  -H "Accept: application/json" \
   https://kernel.scielo.br/documents/JHVKpRBtgd47h5F6YDz6mSm/front
 ```
 
