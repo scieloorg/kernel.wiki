@@ -1,1 +1,1 @@
-* Documents
+* [Documents](https://github.com/scieloorg/kernel/wiki/Documents)
