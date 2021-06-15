@@ -1,6 +1,6 @@
-## Obtém XML do documento
+## Obtém os dados do periódico
 
-Os metadados retornados estarão codificados em XML (utf-8).
+Os metadados retornados estarão codificados em JSON.
 
 `GET /journals/{journal}`
 
